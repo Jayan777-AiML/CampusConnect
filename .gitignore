@@ -1,0 +1,9 @@
+HELP.md
+target/
+.idea/
+.smarttomcat/
+*.iml
+*.iws
+*.ipr
+.mvn/wrapper/maven-wrapper.jar
+application-local.properties
